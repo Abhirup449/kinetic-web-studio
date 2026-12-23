@@ -1,0 +1,12 @@
+{
+  "name": "kinetic-web-studio",
+  "displayName": "Kinetic Web Studio",
+  "version": "1.0.0",
+  "description": "Editorial, scroll-driven, and Awwwards-grade web design skill, routing rule, and design-token MCP server synthesizing Caler Edwards' showcase style, taste-skill, frontend-design, and MengTo/Skills.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Build a kinetic scroll-driven agency portfolio website using Kinetic Web Studio",
+    "Design a dark tactile SaaS landing page with bespoke typography and spotlight cards",
+    "Audit my landing page design plan for anti-slop craft, motion pacing, and accessibility"
+  ]
+}
